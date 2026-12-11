@@ -1,0 +1,34 @@
+.venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+database/*.db
+.env
+
+.pytest_cache/
+app_backup_before_student_auth.py
+
+# Additional generated files
+*.log
+.coverage
+htmlcov/
+
+# Additional local database files
+*.sqlite
+*.sqlite3
+
+# Environment-specific configuration
+.env.*
+!.env.example
+
+# Uploaded student files and profile photos
+uploads/
+
+# Database files and backups
+*.db
+*.db-*
+*.bak
+*.backup
+
+# Local model and application backups
+*_backup*.py
