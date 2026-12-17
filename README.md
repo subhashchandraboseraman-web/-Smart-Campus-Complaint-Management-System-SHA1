@@ -90,7 +90,7 @@ The application uses an NLTK Naive Bayes classifier.
 
 ### Training Dataset
 
-The current training dataset contains 70 labeled complaint examples across five categories.
+The current training dataset contains 60 labeled complaint examples across five categories.
 
 | Category | Training examples |
 |---|---:|
@@ -99,7 +99,7 @@ The current training dataset contains 70 labeled complaint examples across five 
 | Laboratory | 15 |
 | Water | 10 |
 | Cleanliness | 10 |
-| **Total** | **70** |
+| **Total** | **60** |
 
 ### Classification Process
 
@@ -196,13 +196,14 @@ python -m pytest -v
 Latest recorded test result:
 
 - Database workflow: Passed.
-- Student registration: Passed.
-- Duplicate registration: Passed.
-- Correct password authentication: Passed.
-- Incorrect password rejection: Passed.
+- Database initialization preserves existing records: Passed.
+- Database connection cleanup after errors: Passed.
+- Student registration and duplicate registration: Passed.
+- Correct and incorrect password authentication: Passed.
 - Inactive account rejection: Passed.
+- Password hashing and security checks: Passed.
 
-**Latest result: 6 tests passed.**
+**Latest result: 10 tests passed.**
 
 Additional manual verification included complaint submission, AI prediction, administrator status updates, student notifications, complaint history, feedback, and database backup integrity.
 
